@@ -1,0 +1,3 @@
+The model was trained using historical student records.
+I used accuracy because the dataset was balanced.
+Flask was chosen because it is lightweight and easy to use.

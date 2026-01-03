@@ -1,0 +1,28 @@
+AI-Driven Interviewer – Evaluation Report
+--------------------------------------------------
+Generated On: 2026-01-03 10:47:08.896905
+
+Detected Topics:
+- Machine Learning
+- Backend
+
+Initial Interview Questions:
+- Can you explain how you trained your machine learning model?
+- How does your backend API handle requests?
+
+Adaptive Follow-up Questions:
+- Did you try any other models before selecting this one?
+- Why did you choose accuracy over other evaluation metrics?
+- How does Flask handle scalability for larger systems?
+
+Scores:
+Technical Depth: 7/10
+Clarity: 8/10
+Originality: 6/10
+Understanding: 8/10
+
+Final Feedback:
+Technical Depth: Adequate but can be improved.
+Clarity: Strong performance.
+Originality: Adequate but can be improved.
+Understanding: Strong performance.
